@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.pem
+*.pem.txt
+paper_trades.jsonl
+.DS_Store
+venv/
